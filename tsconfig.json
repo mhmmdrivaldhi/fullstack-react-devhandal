@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+
+    "module": "ESNext",
+    "moduleResolution": "node",
+
+    "jsx": "react-jsx",
+
+    "types": ["react", "react-dom"],
+
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}
